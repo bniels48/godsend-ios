@@ -20,6 +20,16 @@ from your own GODsend server.
 
 ## Install
 
+### AltStore or SideStore
+
+Add this source, then install GODsend from it. Updates show up there too.
+
+```
+https://raw.githubusercontent.com/bniels48/godsend-ios/main/altstore.json
+```
+
+### Anything else
+
 Releases ship as an **unsigned IPA**. Sign and install it with the tool you
 already use (Sideloadly, AltStore, SideStore, TrollStore and so on). Signing,
 push notifications and any other entitlements are up to your signing method.
