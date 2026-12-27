@@ -9,7 +9,9 @@ from your own GODsend server.
 ## Features
 
 - Asks for your server address once (`10.0.0.56`, `10.0.0.56:8080` or a full URL)
+- Change the address later in the app's menu or in the iOS Settings app, under GODsend
 - Pull down anywhere to reload
+- No accidental zooming when you tap a text field
 - Two-finger long press for a menu: reload, go to the start page, change server
 - A clear screen when the server can't be reached, with Try again and Change server
 - Native dialogs for the console's confirm and rename prompts

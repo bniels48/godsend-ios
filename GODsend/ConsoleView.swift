@@ -46,6 +46,21 @@ final class ConsoleViewController: UIViewController, WKNavigationDelegate, WKUID
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1"
         config.applicationNameForUserAgent = "GODsendiOS/\(version)"
 
+        // No zooming. Without this, iOS zooms in on every text field with small
+        // text and stays there. WKWebView honors these limits; Safari ignores them.
+        config.ignoresViewportScaleLimits = false
+        config.userContentController.addUserScript(WKUserScript(source: """
+            (function () {
+              var meta = document.querySelector('meta[name="viewport"]');
+              if (!meta) {
+                meta = document.createElement('meta');
+                meta.name = 'viewport';
+                document.head.appendChild(meta);
+              }
+              meta.content = 'width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no';
+            })();
+            """, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+
         webView = WKWebView(frame: .zero, configuration: config)
         webView.navigationDelegate = self
         webView.uiDelegate = self
