@@ -22,10 +22,12 @@ from your own GODsend server.
 
 ### AltStore or SideStore
 
-Add this source, then install GODsend from it. Updates show up there too.
+GODsend is available in [bniels48's IPA Stash](https://github.com/bniels48/ipa-stash),
+one source for all of my iOS apps. Add it, then install GODsend from it.
+Updates show up there too.
 
 ```
-https://raw.githubusercontent.com/bniels48/godsend-ios/main/altstore.json
+https://raw.githubusercontent.com/bniels48/ipa-stash/main/apps.json
 ```
 
 ### Anything else
